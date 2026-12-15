@@ -1,2 +1,5 @@
-# Add this chapter's pinned Python dependencies, one per line.
-# Example: numpy==2.3.2
+# Versions smoke-tested with Python 3.11 on CPU in December 2026.
+# Select a compatible CUDA-enabled build of PyTorch separately if using GPU.
+torch==2.10.0
+numpy==2.3.5
+matplotlib==3.10.8
